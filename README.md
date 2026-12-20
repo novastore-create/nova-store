@@ -1,2 +1,1 @@
-# nova-store
-NOVA Smart Living UK
+file:///data/user/0/com.foxdebug.acodefree/files/public/Index.html
