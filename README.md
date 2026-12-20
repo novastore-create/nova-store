@@ -4,76 +4,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#101010">
 <title>NOVA | Premium Smart Living UK</title>
 <style>
-:root{
- --bg:#101010;--surface:#191919;--surface2:#222;
- --gold:#c9a96e;--gold2:#e5c992;--text:#f5f2ec;
- --muted:#aaa39a;--line:#34312c;--green:#6bb88b;--red:#e17b7b;
-}
+:root{--bg:#101010;--panel:#1b1b1b;--gold:#c9a96e;--white:#f5f2ec;--muted:#aaa39a;--line:#39352e}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,sans-serif}
 button,input,select,textarea{font:inherit}
 button{cursor:pointer}
-header{background:#090909;border-bottom:1px solid var(--line);padding:14px 4%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:5}
-.logo{font:32px Georgia,serif;letter-spacing:6px;color:var(--gold)}
-.header-actions{display:flex;gap:7px}
-button{border-radius:4px}
-.outline{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:10px}
-.gold{background:var(--gold);border:1px solid var(--gold);color:#15110b;padding:12px 17px;font-weight:bold}
-.gold:hover{background:var(--gold2)}
-.hero{min-height:380px;padding:65px 20px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(120deg,#0b0b0b,#29251f,#111);border-bottom:1px solid var(--line)}
+header{background:#080808;border-bottom:1px solid var(--line);padding:15px 4%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
+.logo{font:32px Georgia;color:var(--gold);letter-spacing:6px}
+.gold{background:var(--gold);color:#111;border:0;padding:12px 16px;font-weight:bold;border-radius:4px}
+.outline{background:transparent;color:var(--gold);border:1px solid var(--gold);padding:10px;border-radius:4px}
+.hero{text-align:center;padding:75px 15px;background:linear-gradient(120deg,#090909,#30291f,#111)}
 .hero small{letter-spacing:4px;color:var(--gold)}
-.hero h1{font:clamp(38px,8vw,65px) Georgia;margin:20px 0}
-.hero p{color:#c4bdb1;line-height:1.7}
-main{max-width:1200px;margin:auto;padding:25px 15px}
-h2{font:30px Georgia,serif}
-h3{font:20px Georgia,serif}
-.muted,.notice{color:var(--muted);font-size:12px;line-height:1.6}
-.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-input,select,textarea{width:100%;padding:12px;margin:6px 0;background:#242424;border:1px solid #403c35;color:white;border-radius:4px}
-input::placeholder,textarea::placeholder{color:#aaa}
-textarea{min-height:75px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.product{background:var(--surface);border:1px solid var(--line);border-radius:5px;overflow:hidden}
-.product img{width:100%;height:160px;object-fit:cover;background:#242424}
-.product-info{padding:12px}
-.product-info small{color:var(--gold)}
-.product-info h3{font-size:17px;min-height:38px}
-.product-info p{font-size:12px;color:var(--muted);min-height:32px}
-.price{font-size:18px;color:var(--gold2);font-weight:bold;margin:12px 0}
+.hero h1{font:clamp(38px,8vw,65px) Georgia;margin:22px 0}
+.hero p{color:#ccc;line-height:1.7}
+main{max-width:1150px;margin:auto;padding:22px 14px}
+h2{font:30px Georgia}
+h3{font:20px Georgia}
+input,select,textarea{width:100%;padding:12px;margin:6px 0;background:#252525;color:white;border:1px solid #48433a;border-radius:4px}
+textarea{min-height:70px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.product{background:var(--panel);border:1px solid var(--line);border-radius:5px;overflow:hidden}
+.product img{width:100%;height:155px;object-fit:cover;background:#252525}
+.info{padding:12px}
+.info small{color:var(--gold)}
+.info h3{font-size:17px;min-height:36px}
+.info p,.notice{font-size:12px;color:var(--muted);line-height:1.6}
+.price{color:var(--gold);font-weight:bold;font-size:19px;margin:12px 0}
 .actions{display:flex;gap:6px}
 .actions button{flex:1;padding:10px 4px;font-size:11px}
-.filters{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
-.filters button{white-space:nowrap;background:#242424;border:1px solid var(--line);color:white;padding:10px 14px}
-.filters button.active{background:var(--gold);color:#111;border-color:var(--gold)}
-.panel{background:var(--surface);border:1px solid var(--line);padding:16px;margin:18px 0;border-radius:5px}
-.cartrow{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
-.qty{display:flex;gap:7px;align-items:center}
-.qty button{background:#333;color:white;border:0;padding:8px 11px}
-.summary{background:#222;padding:14px;margin:12px 0}
-.row{display:flex;justify-content:space-between;gap:10px;margin:10px 0}
-.admin{display:none;background:#111;border:1px solid var(--gold)}
-.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0}
-.tabs button{white-space:nowrap;padding:11px;background:#252525;color:white;border:1px solid var(--line)}
-.tabs button.active{background:var(--gold);color:#111}
-.tabcontent{display:none}
-.tabcontent.active{display:block}
+.filters{display:flex;gap:7px;overflow-x:auto;padding:12px 0}
+.filters button,.tabs button{white-space:nowrap;background:#292929;color:white;border:1px solid var(--line);padding:10px}
+.filters button.active,.tabs button.active{background:var(--gold);color:#111}
+.panel{background:var(--panel);border:1px solid var(--line);padding:15px;margin:18px 0;border-radius:5px}
+.admin{display:none;border-color:var(--gold)}
+.tabs{display:flex;gap:5px;overflow-x:auto;margin:12px 0}
+.tab{display:none}
+.tab.active{display:block}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.metric{background:#222;padding:14px;border:1px solid var(--line);border-radius:5px}
+.metric{background:#292929;padding:13px;border:1px solid var(--line)}
 .metric small{color:var(--muted)}
-.metric strong{display:block;color:var(--gold2);font:24px Georgia;margin-top:9px;overflow-wrap:anywhere}
-.inventory,.order,.supplier{padding:14px;background:#222;border:1px solid var(--line);margin:10px 0;overflow-wrap:anywhere}
-.tag{display:inline-block;background:#493b22;color:var(--gold2);padding:5px 9px;border-radius:15px;font-size:10px}
-.smallbtn{background:#333;color:white;border:0;padding:9px;margin:3px}
-.danger{background:#512626;color:#ffd0d0}
-.modal{display:none;position:fixed;inset:0;z-index:10;background:#000d;overflow:auto;padding:12px}
-.modalbox{max-width:500px;background:#191919;border:1px solid var(--gold);padding:20px;margin:20px auto}
+.metric strong{display:block;color:var(--gold);font:23px Georgia;margin-top:9px;overflow-wrap:anywhere}
+.row{display:flex;justify-content:space-between;gap:8px;margin:10px 0}
+.cartrow{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
+.qty{display:flex;align-items:center;gap:7px}
+.qty button{background:#333;color:white;border:0;padding:8px 12px}
+.summary,.inventory,.order,.supplier{background:#252525;padding:13px;margin:10px 0;border:1px solid var(--line);overflow-wrap:anywhere}
+.tag{display:inline-block;background:#493b22;color:#e5c992;padding:5px 8px;font-size:10px;border-radius:12px}
+.smallbtn{background:#393939;color:white;border:0;padding:9px;margin:3px}
+.danger{background:#602d2d}
+.modal{display:none;position:fixed;inset:0;background:#000d;z-index:10;overflow:auto;padding:15px}
+.modalbox{max-width:480px;margin:20px auto;background:#191919;border:1px solid var(--gold);padding:20px}
 .modalbox img{width:100%;max-height:240px;object-fit:contain}
-footer{text-align:center;padding:35px;background:#090909;border-top:1px solid var(--line);color:var(--muted)}
-footer .logo{font-size:28px}
-a{color:var(--gold2)}
+footer{text-align:center;padding:35px;background:#080808;color:var(--muted);border-top:1px solid var(--line)}
+footer .logo{font-size:27px}
 @media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}.cards{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:950px){.grid{grid-template-columns:repeat(4,1fr)}}
 </style>
@@ -82,27 +68,22 @@ a{color:var(--gold2)}
 
 <header>
  <div class="logo">NOVA.</div>
- <div class="header-actions">
+ <div>
   <button class="outline" onclick="openAdmin()">ADMIN</button>
   <button class="gold" onclick="goCart()">BAG (<span id="count">0</span>)</button>
  </div>
 </header>
 
 <section class="hero">
- <div>
-  <small>PREMIUM SMART LIVING · UNITED KINGDOM</small>
-  <h1>Discover a better everyday.</h1>
-  <p>Modern technology. Smart gadgets. Beautiful living.</p>
-  <button class="gold" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">EXPLORE NOVA</button>
- </div>
+ <small>PREMIUM SMART LIVING · UNITED KINGDOM</small>
+ <h1>Discover a better everyday.</h1>
+ <p>Modern technology. Smart gadgets. Beautiful living.</p>
+ <button class="gold" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">EXPLORE NOVA</button>
 </section>
 
 <main>
 <section id="shop">
- <div class="section-head">
-  <h2>The NOVA Collection</h2>
-  <span class="muted">Premium selection · GBP</span>
- </div>
+ <h2>The NOVA Collection</h2>
  <input id="search" placeholder="Search products..." oninput="render()">
  <div class="filters">
   <button class="active" onclick="filter('All',this)">All</button>
@@ -119,7 +100,7 @@ a{color:var(--gold2)}
  <div id="cartItems"></div>
  <div class="summary" id="cartSummary"></div>
  <button class="gold" id="checkoutButton" onclick="checkoutOpen()">CHECKOUT</button>
- <p class="notice">Demonstration checkout only. No real payments are collected.</p>
+ <p class="notice">Demonstration only. No real payments are collected.</p>
 </section>
 
 <section class="admin panel" id="admin">
@@ -134,37 +115,27 @@ a{color:var(--gold2)}
   <button onclick="tab('dataTab',this)">Data</button>
  </div>
 
- <div id="dashboard" class="tabcontent active">
+ <div id="dashboard" class="tab active">
   <h2>Business overview</h2>
   <div class="cards" id="metrics"></div>
-  <div class="panel">
-   <h3>Business activity</h3>
-   <div id="businessSummary"></div>
-  </div>
-  <p class="notice">Estimates only. Unknown costs, taxes, returns and other expenses may affect actual profit.</p>
+  <div class="panel" id="businessSummary"></div>
+  <p class="notice">Estimates exclude unknown costs, taxes, advertising and refunds.</p>
  </div>
 
- <div id="catalog" class="tabcontent">
+ <div id="catalog" class="tab">
   <h2>Product management</h2>
   <form id="productForm">
    <input id="pname" placeholder="Product name" required maxlength="100">
-   <select id="pcat">
-    <option>Gadgets</option><option>Electronics</option><option>Kitchen</option><option>Smart Home</option>
-   </select>
+   <select id="pcat"><option>Gadgets</option><option>Electronics</option><option>Kitchen</option><option>Smart Home</option></select>
    <input id="pprice" type="number" min=".01" step=".01" placeholder="Selling price (£)" required>
-   <textarea id="pdesc" placeholder="Product description"></textarea>
-   <input id="pimage" type="url" placeholder="Photo URL (https://...)">
-   <label>Supplier</label>
-   <select id="psupplier"><option value="">No supplier selected</option></select>
+   <textarea id="pdesc" placeholder="Description"></textarea>
+   <input id="pimage" type="url" placeholder="Photo URL">
+   <select id="psupplier"><option value="">No supplier</option></select>
    <input id="psku" placeholder="SKU">
    <input id="pcost" type="number" min="0" step=".01" placeholder="Product cost (£)">
-   <input id="pshipping" type="number" min="0" step=".01" placeholder="Shipping cost (£)">
+   <input id="pshipping" type="number" min="0" step=".01" placeholder="Shipping (£)">
    <input id="pfees" type="number" min="0" step=".01" placeholder="Other fees (£)">
-   <select id="pverify">
-    <option>Supplier verification pending</option>
-    <option>Supplier verified</option>
-    <option>Supplier unavailable</option>
-   </select>
+   <select id="pverify"><option>Supplier verification pending</option><option>Supplier verified</option><option>Supplier unavailable</option></select>
    <button class="gold" id="saveProduct">ADD PRODUCT</button>
    <button type="button" class="smallbtn" onclick="resetProduct()">CLEAR</button>
   </form>
@@ -172,44 +143,41 @@ a{color:var(--gold2)}
   <div id="inventory"></div>
  </div>
 
- <div id="suppliers" class="tabcontent">
+ <div id="suppliers" class="tab">
   <h2>Supplier management</h2>
   <form id="supplierForm">
    <input id="sname" placeholder="Supplier name" required>
    <input id="surl" type="url" placeholder="Supplier website">
    <input id="sdelivery" placeholder="Estimated UK delivery">
    <input id="scontact" placeholder="Contact details / notes">
-   <select id="sstatus">
-    <option>Not verified</option><option>Verified</option><option>Rejected</option>
-   </select>
+   <select id="sstatus"><option>Not verified</option><option>Verified</option><option>Rejected</option></select>
    <button class="gold">SAVE SUPPLIER</button>
   </form>
   <div id="supplierList"></div>
-  <p class="notice">Supplier records do not create automatic supplier orders.</p>
+  <p class="notice">Supplier records do not automatically place orders.</p>
  </div>
 
- <div id="ordersTab" class="tabcontent">
+ <div id="ordersTab" class="tab">
   <h2>Order management</h2>
   <div class="summary" id="orderStats"></div>
   <div id="orders"></div>
  </div>
 
- <div id="calculator" class="tabcontent">
+ <div id="calculator" class="tab">
   <h2>Profit calculator</h2>
-  <label>Selling price (£)</label><input id="calcSale" type="number" value="29.99" min="0" step=".01">
-  <label>Product cost (£)</label><input id="calcCost" type="number" value="12" min="0" step=".01">
-  <label>Shipping (£)</label><input id="calcShip" type="number" value="3" min="0" step=".01">
-  <label>Payment fees (£)</label><input id="calcFees" type="number" value="1" min="0" step=".01">
-  <label>Other costs (£)</label><input id="calcOther" type="number" value="0" min="0" step=".01">
+  <label>Selling price (£)</label><input id="calcSale" type="number" value="29.99" min="0">
+  <label>Product cost (£)</label><input id="calcCost" type="number" value="12" min="0">
+  <label>Shipping (£)</label><input id="calcShip" type="number" value="3" min="0">
+  <label>Payment fees (£)</label><input id="calcFees" type="number" value="1" min="0">
+  <label>Other costs (£)</label><input id="calcOther" type="number" value="0" min="0">
   <button class="gold" onclick="calculateProfit()">CALCULATE PROFIT</button>
   <div id="calcResult"></div>
-  <p class="notice">Margin = profit divided by selling price × 100.</p>
  </div>
 
- <div id="dataTab" class="tabcontent">
+ <div id="dataTab" class="tab">
   <h2>Data management</h2>
   <div class="panel">
-   <h3>Import product JSON</h3>
+   <h3>Import products JSON</h3>
    <input type="file" id="importFile" accept=".json,application/json">
    <button class="gold" onclick="importProducts()">IMPORT PRODUCTS</button>
   </div>
@@ -221,7 +189,7 @@ a{color:var(--gold2)}
   </div>
   <div class="panel">
    <h3>Storage</h3>
-   <p class="notice">Data is stored locally in this browser. Export backups regularly.</p>
+   <p class="notice">Data is saved locally in this browser. Export backups regularly.</p>
    <button class="smallbtn danger" onclick="resetDemo()">RESET DEMO DATA</button>
   </div>
  </div>
@@ -247,16 +215,16 @@ a{color:var(--gold2)}
   <button class="outline" onclick="checkoutClose()">CLOSE ✕</button>
   <h2>Checkout</h2>
   <form id="checkoutForm">
-   <input id="cname" placeholder="Full name" required maxlength="100">
-   <input id="cemail" type="email" placeholder="Email" required maxlength="150">
+   <input id="cname" placeholder="Full name" required>
+   <input id="cemail" type="email" placeholder="Email" required>
    <input id="cphone" type="tel" placeholder="Phone (optional)">
-   <input id="caddress" placeholder="Address" required maxlength="150">
-   <input id="ccity" placeholder="City" required maxlength="100">
-   <input id="cpostcode" placeholder="UK Postcode" required maxlength="12">
+   <input id="caddress" placeholder="Address" required>
+   <input id="ccity" placeholder="City" required>
+   <input id="cpostcode" placeholder="UK Postcode" required>
    <div class="summary" id="checkoutTotal"></div>
    <button class="gold">PLACE DEMO ORDER</button>
   </form>
-  <p class="notice">Test only. No payment is collected. Do not enter real customer information.</p>
+  <p class="notice">Demo only. Do not enter real customer information.</p>
  </div>
 </div>
 
@@ -287,27 +255,18 @@ const initial=starter.map((x,i)=>({
  verification:"Supplier verification pending"
 }));
 
-function load(key,fallback,old){
- try{
-  let v=localStorage.getItem(key);
-  if(v!==null)return JSON.parse(v);
-  if(old){
-   let previous=localStorage.getItem(old);
-   if(previous!==null)return JSON.parse(previous);
-  }
- }catch(e){}
- return fallback;
+function load(key,fallback){
+ try{let v=localStorage.getItem(key);return v===null?fallback:JSON.parse(v)}
+ catch(e){return fallback}
 }
-let products=load("nova70_products",initial,"nova62_products");
-let cart=load("nova70_cart",[],"nova62_cart");
-let orders=load("nova70_orders",[],"nova62_orders");
-let suppliers=load("nova70_suppliers",[],"nova62_suppliers");
+let products=load("nova70_products",initial);
+let cart=load("nova70_cart",[]);
+let orders=load("nova70_orders",[]);
+let suppliers=load("nova70_suppliers",[]);
 if(!Array.isArray(products))products=initial;
 if(!Array.isArray(cart))cart=[];
 if(!Array.isArray(orders))orders=[];
 if(!Array.isArray(suppliers))suppliers=[];
-products=products.map(p=>({...p,cost:p.cost===undefined?null:p.cost,shipping:Number(p.shipping||0),fees:Number(p.fees||0),supplierId:p.supplierId??null}));
-
 let category="All",editingProduct=null,editingSupplier=null;
 
 function $(id){return document.getElementById(id)}
@@ -322,7 +281,7 @@ function save(){
   localStorage.setItem("nova70_cart",JSON.stringify(cart));
   localStorage.setItem("nova70_orders",JSON.stringify(orders));
   localStorage.setItem("nova70_suppliers",JSON.stringify(suppliers));
- }catch(e){alert("Storage unavailable or full. Export a backup.")}
+ }catch(e){alert("Storage unavailable. Export a backup.")}
 }
 function image(p){
  let src=validImage(p.image);
@@ -339,7 +298,7 @@ function render(){
  $("products").innerHTML=list.length?list.map(p=>`
  <article class="product">
  ${image(p)}
- <div class="product-info">
+ <div class="info">
  <small>${esc(p.cat)}</small>
  <h3>${esc(p.name)}</h3>
  <p>${esc(p.desc)}</p>
@@ -348,9 +307,7 @@ function render(){
  <div class="actions">
  <button class="outline" onclick="details(${p.id})">DETAILS</button>
  <button class="gold" onclick="add(${p.id})">ADD</button>
- </div>
- </div>
- </article>`).join(""):"<p>No products found.</p>";
+ </div></div></article>`).join(""):"<p>No products found.</p>";
  cartRender();
 }
 function add(id){cart.push(id);save();cartRender()}
@@ -388,18 +345,17 @@ function checkoutOpen(){
  $("checkoutModal").style.display="block";
 }
 function checkoutClose(){$("checkoutModal").style.display="none"}
-
 $("checkoutForm").onsubmit=function(e){
  e.preventDefault();
  if(!cart.length)return;
  let postcode=$("cpostcode").value.trim().toUpperCase();
  if(!/^(GIR 0AA|(?:[A-Z]{1,2}[0-9][A-Z0-9]?\s?[0-9][A-Z]{2}))$/.test(postcode)){
-  alert("Enter a valid UK postcode.");return;
+ alert("Enter a valid UK postcode.");return;
  }
  let t=totals();
  let items=cart.map(id=>{
   let p=products.find(x=>x.id===id);
-  return p?{id:p.id,name:p.name,price:Number(p.price),cost:p.cost===null?null:Number(p.cost),shipping:Number(p.shipping||0),fees:Number(p.fees||0),quantity:1}:null;
+  return p?{id:p.id,name:p.name,price:Number(p.price),cost:p.cost??null,shipping:p.shipping||0,fees:p.fees||0,quantity:1}:null;
  }).filter(Boolean);
  let o={
   id:"NOVA-"+Date.now(),date:new Date().toISOString(),
@@ -414,12 +370,11 @@ $("checkoutForm").onsubmit=function(e){
 };
 
 function openAdmin(){
- $("admin").style.display="block";
- refreshAdmin();
+ $("admin").style.display="block";refreshAdmin();
  $("admin").scrollIntoView({behavior:"smooth"});
 }
 function tab(id,b){
- document.querySelectorAll(".tabcontent").forEach(x=>x.classList.remove("active"));
+ document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
  document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active"));
  $(id).classList.add("active");b.classList.add("active");
 }
@@ -443,17 +398,17 @@ $("productForm").onsubmit=function(e){
  let ship=Number($("pshipping").value||0),fee=Number($("pfees").value||0);
  let img=$("pimage").value.trim();
  if(!Number.isFinite(price)||price<=0||(cost!==null&&(!Number.isFinite(cost)||cost<0))||ship<0||fee<0||(img&&!validImage(img))){
-  alert("Check product information.");return;
+ alert("Check product information.");return;
  }
  let sid=$("psupplier").value||null;
  let supplier=suppliers.find(s=>String(s.id)===String(sid));
  let data={
-  id:editingProduct??Date.now(),name:$("pname").value.trim(),
-  cat:$("pcat").value,price,desc:$("pdesc").value.trim(),
-  image:validImage(img),supplierId:sid,
-  supplier:supplier?supplier.name:"To be confirmed",
-  sku:$("psku").value.trim(),cost,shipping:ship,fees:fee,
-  verification:$("pverify").value
+ id:editingProduct??Date.now(),name:$("pname").value.trim(),
+ cat:$("pcat").value,price,desc:$("pdesc").value.trim(),
+ image:validImage(img),supplierId:sid,
+ supplier:supplier?supplier.name:"To be confirmed",
+ sku:$("psku").value.trim(),cost,shipping:ship,fees:fee,
+ verification:$("pverify").value
  };
  let i=products.findIndex(p=>p.id===data.id);
  if(i>=0)products[i]=data;else products.push(data);
@@ -496,9 +451,9 @@ $("supplierForm").onsubmit=function(e){
  let url=$("surl").value.trim();
  if(url&&!/^https?:\/\//i.test(url)){alert("Use a valid website link.");return}
  let data={
-  id:editingSupplier??Date.now(),name:$("sname").value.trim(),
-  url,delivery:$("sdelivery").value.trim(),
-  contact:$("scontact").value.trim(),status:$("sstatus").value
+ id:editingSupplier??Date.now(),name:$("sname").value.trim(),
+ url,delivery:$("sdelivery").value.trim(),
+ contact:$("scontact").value.trim(),status:$("sstatus").value
  };
  let i=suppliers.findIndex(s=>s.id===data.id);
  if(i>=0)suppliers[i]=data;else suppliers.push(data);
@@ -554,8 +509,8 @@ function showDashboard(){
  let revenue=active.reduce((s,o)=>s+Number(o.total||0),0);
  let costs=0,unknown=0;
  active.forEach(o=>(o.items||[]).forEach(i=>{
-  if(i.cost===null||i.cost===undefined)unknown++;
-  else costs+=(Number(i.cost)+Number(i.shipping||0)+Number(i.fees||0))*Number(i.quantity||1);
+ if(i.cost===null||i.cost===undefined)unknown++;
+ else costs+=(Number(i.cost)+Number(i.shipping||0)+Number(i.fees||0))*Number(i.quantity||1);
  }));
  let profit=revenue-costs;
  $("metrics").innerHTML=`
@@ -572,15 +527,15 @@ function showDashboard(){
  <div class="row"><span>Dispatched</span><b>${orders.filter(o=>o.status==="Dispatched").length}</b></div>
  <div class="row"><span>Verified suppliers</span><b>${suppliers.filter(s=>s.status==="Verified").length}</b></div>
  <div class="row"><span>Products pending verification</span><b>${products.filter(p=>p.verification==="Supplier verification pending").length}</b></div>
- <p class="notice">*Estimates exclude unknown costs and may omit taxes, refunds, advertising and other expenses. Unknown item costs: ${unknown}.</p>`;
+ <p class="notice">*Estimates exclude unknown costs and other expenses. Unknown item costs: ${unknown}.</p>`;
 }
 
-// CALCULATOR
+// PROFIT
 function calculateProfit(){
  let s=Number($("calcSale").value),c=Number($("calcCost").value),
  sh=Number($("calcShip").value),f=Number($("calcFees").value),other=Number($("calcOther").value);
  if(![s,c,sh,f,other].every(Number.isFinite)||s<=0||[c,sh,f,other].some(x=>x<0)){
-  alert("Enter valid amounts.");return;
+ alert("Enter valid amounts.");return;
  }
  let cost=c+sh+f+other,profit=s-cost;
  $("calcResult").innerHTML=`<div class="summary"><h3>Estimated profit: ${money(profit)}</h3>
@@ -590,31 +545,31 @@ function calculateProfit(){
  <div class="row"><span>Markup on costs</span><b>${cost?(profit/cost*100).toFixed(1)+"%":"N/A"}</b></div></div>`;
 }
 
-// IMPORT AND EXPORT
+// IMPORT / EXPORT
 function importProducts(){
  let file=$("importFile").files[0];
  if(!file){alert("Choose a JSON file.");return}
  let reader=new FileReader();
  reader.onload=function(){
-  try{
-   let data=JSON.parse(reader.result);
-   if(!Array.isArray(data))throw Error("Expected a JSON array.");
-   let added=0;
-   data.forEach(x=>{
-    let price=Number(x.price);
-    if(!x.name||!Number.isFinite(price)||price<=0)return;
-    products.push({
-     id:Date.now()+added,name:String(x.name).slice(0,100),
-     cat:["Gadgets","Electronics","Kitchen","Smart Home"].includes(x.cat)?x.cat:"Gadgets",
-     price,desc:String(x.desc||"").slice(0,500),image:validImage(x.image),
-     supplierId:null,supplier:String(x.supplier||"To be confirmed"),
-     sku:String(x.sku||""),cost:x.cost==null?null:Number(x.cost),
-     shipping:Number(x.shipping||0),fees:Number(x.fees||0),
-     verification:"Supplier verification pending"
-    });added++;
-   });
-   save();render();refreshAdmin();alert(added+" products imported.");
-  }catch(e){alert("Import error: "+e.message)}
+ try{
+ let data=JSON.parse(reader.result);
+ if(!Array.isArray(data))throw Error("Expected a JSON array.");
+ let added=0;
+ data.forEach(x=>{
+ let price=Number(x.price);
+ if(!x.name||!Number.isFinite(price)||price<=0)return;
+ products.push({
+ id:Date.now()+added,name:String(x.name).slice(0,100),
+ cat:["Gadgets","Electronics","Kitchen","Smart Home"].includes(x.cat)?x.cat:"Gadgets",
+ price,desc:String(x.desc||"").slice(0,500),image:validImage(x.image),
+ supplierId:null,supplier:String(x.supplier||"To be confirmed"),
+ sku:String(x.sku||""),cost:x.cost==null?null:Number(x.cost),
+ shipping:Number(x.shipping||0),fees:Number(x.fees||0),
+ verification:"Supplier verification pending"
+ });added++;
+ });
+ save();render();refreshAdmin();alert(added+" products imported.");
+ }catch(e){alert("Import error: "+e.message)}
  };
  reader.readAsText(file);
 }
@@ -631,7 +586,6 @@ function resetDemo(){
  products=initial;cart=[];orders=[];suppliers=[];
  save();render();refreshAdmin();alert("Demo reset.");
 }
-
 save();render();refreshAdmin();
 </script>
 </body>
